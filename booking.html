@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | Best Spa in DHA Karachi | Signature Wellness & Spa</title>
+  <meta name="description" content="Book your spa appointment at Signature Wellness & Spa in DHA Phase 6 Karachi. Choose from body treatments, massage therapies, Thai therapies and nail care.">
+  <meta name="keywords" content="book spa karachi, appointment spa dha, book massage karachi, spa booking karachi">
+  <meta property="og:title" content="Book Appointment | Signature Wellness & Spa DHA Karachi">
+  <meta property="og:description" content="Book your premium spa experience in DHA Phase 6 Karachi.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+<div id="preloader">
+  <div class="loader"></div>
+</div>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="assets/images/logo.png" alt="Signature Wellness & Spa" class="logo-img">
+    </a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="booking.html" class="active">Booking</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://wa.me/923008155020" class="btn btn-accent btn-sm" target="_blank">Book Now</a>
+    </nav>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <h1 data-aos="fade-up">Book Appointment</h1>
+    <div class="breadcrumb" data-aos="fade-up" data-aos-delay="100">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span>Booking</span>
+    </div>
+  </div>
+</section>
+
+<section class="booking-section section-padding">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Reserve Your Experience</span>
+      <h2>Book Your Appointment</h2>
+      <div class="section-divider"></div>
+      <p>Fill in the form below and we will confirm your booking within 24 hours</p>
+    </div>
+    <div class="booking-wrapper">
+      <div class="booking-form" data-aos="fade-right">
+        <form id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name <span class="required">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+              <span class="error-msg">Please enter your full name</span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
+              <span class="error-msg">Please enter a valid email address</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="+92 300 0000000" required>
+              <span class="error-msg">Please enter your phone number</span>
+            </div>
+            <div class="form-group">
+              <label>Gender <span class="required">*</span></label>
+              <div class="radio-group">
+                <label><input type="radio" name="gender" value="Male" required> Male</label>
+                <label><input type="radio" name="gender" value="Female" required> Female</label>
+              </div>
+              <span class="error-msg">Please select your gender</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="serviceCategory">Service Category <span class="required">*</span></label>
+              <select id="serviceCategory" name="serviceCategory" required>
+                <option value="">Select a category</option>
+                <option value="body-treatment">Body Treatment</option>
+                <option value="massage-therapy">Massage Therapy</option>
+                <option value="thai-therapy">Thai Therapy</option>
+                <option value="nail-care">Nail Care</option>
+              </select>
+              <span class="error-msg">Please select a service category</span>
+            </div>
+            <div class="form-group">
+              <label for="service">Service <span class="required">*</span></label>
+              <select id="service" name="service" disabled required>
+                <option value="">First select a category</option>
+              </select>
+              <span class="error-msg">Please select a service</span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Appointment Date <span class="required">*</span></label>
+              <input type="date" id="date" name="date" required>
+              <span class="error-msg">Please select a valid future date</span>
+            </div>
+            <div class="form-group">
+              <label for="time">Appointment Time <span class="required">*</span></label>
+              <input type="time" id="time" name="time" required>
+              <span class="error-msg">Please select a time</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="notes">Additional Notes</label>
+            <textarea id="notes" name="notes" placeholder="Any special requests or health concerns..."></textarea>
+          </div>
+          <div class="checkbox-group">
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the terms and conditions and confirm that the information provided is accurate <span class="required">*</span></label>
+          </div>
+          <button type="submit" class="btn btn-primary">Book Appointment</button>
+        </form>
+      </div>
+      <div class="booking-info" data-aos="fade-left">
+        <h3>Booking Information</h3>
+        <div class="booking-info-item">
+          <div class="icon">&#9742;</div>
+          <div>
+            <h4>Phone / WhatsApp</h4>
+            <p><a href="https://wa.me/923008155020" style="color:var(--accent);">+92 300 8155020</a></p>
+          </div>
+        </div>
+        <div class="booking-info-item">
+          <div class="icon">&#9906;</div>
+          <div>
+            <h4>Location</h4>
+            <p>Building 11-C, Ground Floor, Ittehad Commercial Lane 4, DHA Phase 6, Karachi</p>
+          </div>
+        </div>
+        <div class="booking-info-item">
+          <div class="icon">&#9993;</div>
+          <div>
+            <h4>Email</h4>
+            <p>saleemdna@gmail.com</p>
+          </div>
+        </div>
+        <div class="working-hours">
+          <h4>Working Hours</h4>
+          <div class="hour-row"><span>Monday</span><span>11:00 AM - 10:00 PM</span></div>
+          <div class="hour-row"><span>Tuesday</span><span class="closed">Closed</span></div>
+          <div class="hour-row"><span>Wednesday</span><span>11:00 AM - 10:00 PM</span></div>
+          <div class="hour-row"><span>Thursday</span><span>11:00 AM - 10:00 PM</span></div>
+          <div class="hour-row"><span>Friday</span><span>11:00 AM - 10:00 PM</span></div>
+          <div class="hour-row"><span>Saturday</span><span>11:00 AM - 10:00 PM</span></div>
+          <div class="hour-row"><span>Sunday</span><span>11:00 AM - 10:00 PM</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo-text">Signature Wellness & Spa</span>
+        <p>Premium Wellness Experience in Karachi. We are dedicated to providing exceptional wellness therapies with personalized care in a serene and luxurious environment.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="booking.html">Book Appointment</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul class="footer-links">
+          <li><a href="services.html#body-treatments">Body Treatments</a></li>
+          <li><a href="services.html#massage-therapies">Massage Therapies</a></li>
+          <li><a href="services.html#thai-therapies">Thai Therapies</a></li>
+          <li><a href="services.html#nail-care">Nail Care</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="footer-contact">
+          <li>
+            <span class="icon">&#9906;</span>
+            <span>Building 11-C, Ground Floor, Ittehad Commercial Lane 4, DHA Phase 6, Karachi</span>
+          </li>
+          <li>
+            <span class="icon">&#9742;</span>
+            <a href="https://wa.me/923008155020">+92 300 8155020</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Signature Wellness & Spa. All Rights Reserved.</span>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/p/Signature-Wellness-Spa-61569515937226/" target="_blank" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/signaturewellnessandspa/" target="_blank" aria-label="Instagram">i</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/923008155020" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">&#8593;</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/booking.js"></script>
+</body>
+</html>
